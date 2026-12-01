@@ -51,3 +51,7 @@ The interactive dashboard provides an overview of sales performance through KPI 
 ## Conclusion
 
 The analysis demonstrates how Microsoft Excel can be used to transform raw sales data into meaningful business insights. The findings provide useful information about revenue trends, product performance, store performance and customer transaction patterns, supporting data-driven business decisions.
+
+## Dashboard Preview
+
+![Maven Roasters Dashboard](maven-roasters-dashboard.png)
