@@ -54,4 +54,4 @@ The analysis demonstrates how Microsoft Excel can be used to transform raw sales
 
 ## Dashboard Preview
 
-![Maven Roasters Dashboard](maven-roasters-dashboard.png)
+![Maven Roasters Sales Dashboard](Maven%20roasters%20dashboard.png)
